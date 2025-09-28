@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heritage Haat - Jharkhand Tourism</title>
+
+    <!-- Load Google <model-viewer> web component -->
+    <script
+      type="module"
+      src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+    </script>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: sans-serif;
+        background: #fafafa;
+      }
+      .viewer-container {
+        max-width: 600px;
+        margin: 20px auto;
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- Demo Model Viewer (remove later if you only want React to render) -->
+    <div class="viewer-container">
+      <model-viewer
+        src="/models/pottery.glb"
+        alt="Pottery from Jharkhand"
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+        camera-controls
+        auto-rotate
+        style="width: 100%; height: 400px;">
+      </model-viewer>
+    </div>
+
+    <!-- React app mounts here -->
+    <script type="module" src="/client/App.tsx"></script>
+  </body>
+</html>
