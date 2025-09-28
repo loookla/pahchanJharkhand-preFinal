@@ -20,6 +20,9 @@ import NotFound from "./pages/NotFound";
 import Jharkhand360 from "./pages/Jharkhand360";
 import HeritageHaat from "./pages/HeritageHaat";
 import InteractiveMapPage from "./pages/InteractiveMap";
+import HotelBooking from "./pages/HotelBooking";
+import TourGuideBooking from "./pages/TourGuideBooking";
+import BookingConfirmation from "./pages/BookingConfirmation";
 
 const queryClient = new QueryClient();
 
@@ -53,6 +56,9 @@ const App = () => (
             <Route path="/itinerary" element={<ItineraryPlanner />} />
             <Route path="/jharkhand360" element={<Jharkhand360 />} />
             <Route path="/interactive-map" element={<InteractiveMapPage />} />
+            <Route path="/book/hotel" element={<HotelBooking />} />
+            <Route path="/book/tour-guide" element={<TourGuideBooking />} />
+            <Route path="/booking/confirmation" element={<BookingConfirmation />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

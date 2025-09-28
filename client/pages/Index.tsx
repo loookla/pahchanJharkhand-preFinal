@@ -412,12 +412,18 @@ export default function Index() {
             </div>
 
             {/* Search Button */}
-            <div className="flex justify-center">
+            <div className="flex justify-center gap-4">
               <button 
                 onClick={handleSearch}
                 className="bg-black text-white px-12 py-3 rounded-full font-semibold text-lg shadow-[0_3px_0_#000] active:translate-y-[1px] hover:bg-gray-800 transition-all duration-200 hover:scale-105"
               >
                 Search
+              </button>
+              <button 
+                onClick={() => navigate('/book/hotel')}
+                className="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold text-lg shadow-[0_3px_0_#1e40af] active:translate-y-[1px] hover:bg-blue-700 transition-all duration-200 hover:scale-105"
+              >
+                Book Hotel
               </button>
             </div>
           </div>
